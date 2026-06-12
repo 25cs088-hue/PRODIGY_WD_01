@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interactive Navigation Menu</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family:Arial, sans-serif;
+    }
+
+    html{
+        scroll-behavior:smooth;
+    }
+
+    /* Navigation Bar */
+    nav{
+        position:fixed;
+        top:0;
+        width:100%;
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        padding:15px 40px;
+        background:transparent;
+        transition:0.4s;
+        z-index:1000;
+    }
+
+    nav.scrolled{
+        background:#1e293b;
+        box-shadow:0 2px 10px rgba(0,0,0,0.3);
+    }
+
+    .logo{
+        color:white;
+        font-size:24px;
+        font-weight:bold;
+    }
+
+    .nav-links{
+        list-style:none;
+        display:flex;
+        gap:25px;
+    }
+
+    .nav-links a{
+        text-decoration:none;
+        color:white;
+        font-size:18px;
+        transition:0.3s;
+    }
+
+    .nav-links a:hover{
+        color:#38bdf8;
+    }
+
+    /* Sections */
+    section{
+        min-height:100vh;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        text-align:center;
+        color:white;
+        padding:80px 20px;
+    }
+
+    section div{
+        max-width:700px;
+    }
+
+    section h1{
+        font-size:45px;
+        margin-bottom:20px;
+    }
+
+    section p{
+        font-size:18px;
+        line-height:1.8;
+    }
+
+    #home{
+        background:#0f172a;
+    }
+
+    #about{
+        background:#334155;
+    }
+
+    #services{
+        background:#475569;
+    }
+
+    #portfolio{
+        background:#64748b;
+    }
+
+    #contact{
+        background:#94a3b8;
+    }
+
+    .contact-btn{
+        display:inline-block;
+        margin-top:15px;
+        padding:12px 25px;
+        background:#38bdf8;
+        color:white;
+        text-decoration:none;
+        border-radius:5px;
+        font-size:18px;
+        transition:0.3s;
+    }
+
+    .contact-btn:hover{
+        background:#0ea5e9;
+    }
+
+</style>
+</head>
+<body>
+
+<!-- Navigation Menu -->
+<nav id="navbar">
+    <div class="logo">Prodigy Infotech</div>
+
+    <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- Home Section -->
+<!-- Home Section -->
+<section id="home">
+    <div>
+        <h1>Welcome to Prodigy InfoTech</h1>
+        <p>
+            Prodigy InfoTech is dedicated to providing students and aspiring
+            professionals with valuable internship opportunities and practical
+            learning experiences. We help learners develop technical skills
+            through real-world projects and industry-oriented training.
+        </p>
+    </div>
+</section>
+
+<!-- About Section -->
+<section id="about">
+    <div>
+        <h1>About Prodigy InfoTech</h1>
+        <p>
+            Prodigy InfoTech is a platform that empowers students by offering
+            internships in various domains such as Web Development, Data Science,
+            Machine Learning, and Software Development. Our mission is to bridge
+            the gap between academic learning and industry requirements.
+        </p>
+    </div>
+</section>
+
+<!-- Services Section -->
+<section id="services">
+    <div>
+        <h1>Our Services</h1>
+        <p>
+            We provide internship programs, project-based learning, technical
+            workshops, career guidance, skill development courses, and mentorship
+            opportunities to help students enhance their professional growth.
+        </p>
+    </div>
+</section>
+
+<!-- Portfolio Section -->
+<section id="portfolio">
+    <div>
+        <h1>Projects & Achievements</h1>
+        <p>
+            Interns at Prodigy InfoTech work on innovative projects that help
+            them gain practical experience. These projects strengthen problem-solving
+            abilities, coding skills, and teamwork while building an impressive
+            professional portfolio.
+        </p>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact">
+    <div>
+        <h1>Contact Us</h1>
+        <p>
+            Interested in joining our internship programs? Connect with
+            Prodigy InfoTech to explore exciting opportunities, gain industry
+            experience, and take the next step in your career journey.
+        </p>
+        <br>
+
+        <a href="https://prodigyinfotech.dev/" target="_blank" class="contact-btn">
+            Visit Prodigy InfoTech
+        </a>
+    </div>
+</section>
+
+<script>
+    const navbar = document.getElementById("navbar");
+
+    window.addEventListener("scroll", function() {
+        if (window.scrollY > 50) {
+            navbar.classList.add("scrolled");
+        } else {
+            navbar.classList.remove("scrolled");
+        }
+    });
+</script>
+
+</body>
+</html>
